@@ -10,8 +10,8 @@ import { CcalUrl, workerSecrets } from "../local/credentials"
 Deploy.run(
   {
     app: "ccal",
-    url: CcalUrl.name,
-    secrets: workerSecrets,
+    verification: Deploy.Cloudflare.workerHealth(CcalUrl.name),
+    secrets: [...Deploy.Cloudflare.deploySecrets(), ...workerSecrets],
     // Saved in ~/.config/ccal/deploy.json; a variable of the same name in the shell wins over it.
     settings: Schema.Struct({
       // Public: the UI embeds it, so the build, which never sees a secret, needs it.

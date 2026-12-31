@@ -15,6 +15,7 @@
     "alchemy.run.ts",
     "src/shared",
     "src/cli",
+    "src/deploy",
     "src/local",
     "tests/e2e",
     "tests/smoke",

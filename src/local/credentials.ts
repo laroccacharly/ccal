@@ -1,6 +1,6 @@
 import * as Credentials from "effect-lib/credentials"
 
-// What deploying ccal needs, read from the environment first, then the OS keyring, where `bun run deploy login`
+// What deploying ccal needs, read from the environment, then the vault, then the OS keyring, where `bun run deploy login`
 // stores it. Shared by `bun run deploy` and the smoke test, which targets the same URL.
 
 /** Where visitors load the app, e.g. https://cal.example.com; its host is attached to the Worker as a custom domain. */

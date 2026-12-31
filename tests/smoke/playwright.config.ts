@@ -8,7 +8,7 @@ import { CcalUrl } from "../../src/local/credentials"
 
 // Smoke test of the deployed app (tests/smoke): it books for real, so run it only when asked.
 // It targets CCAL_URL, the URL `bun run deploy` deploys to; set BASE_URL to test another deployment. `test:smoke`
-// runs Playwright under Bun, which loads effect-lib's TypeScript and has the OS keyring.
+// runs Playwright under Bun, which loads effect-lib's TypeScript and can access the vault and OS keyring.
 const deployedUrl = async () =>
   await Effect.runPromise(
     CcalUrl.resolve.pipe(
