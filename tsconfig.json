@@ -17,6 +17,7 @@
     "src/cli",
     "src/deploy",
     "src/local",
+    "tests/bun",
     "tests/e2e",
     "tests/smoke",
     "playwright.config.ts",
